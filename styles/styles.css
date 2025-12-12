@@ -1,0 +1,24 @@
+.main-container{
+    display: flex;
+   
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    align-content: center;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.userInput{
+    margin-top: 1rem;
+}
+
+.userQuestion{
+    margin-top: 4rem;
+    font-size: 45px;
+}
+
+.ballAnswer{
+    margin-top: 2rem;
+    font-size: 75px;
+}
